@@ -31,7 +31,7 @@ Important:
 - `Dockerfile`: submission container build recipe.
 - `requirements.txt`: pinned dependencies for reproducibility.
 - `AUTHORS.txt`: list of authors.
-- `LICENSE.txt`: license for the code.
+- `LICENSE`: license for the code.
 
 ## Quick Start
 
