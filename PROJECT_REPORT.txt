@@ -1,0 +1,94 @@
+================================================================================
+PHYSIONET CHALLENGE 2026: COGNITIVE IMPAIRMENT PREDICTION FROM PSG
+DETAILED PROJECT REPORT & DOCUMENTATION
+================================================================================
+Date: March 31, 2026
+Authors: Muhammad Moeez, Hiba Mazhar
+Repository: m-moeez123/PhysioNet-Challenge-2026
+Branch: main
+================================================================================
+
+1. PROJECT OVERVIEW
+------------------
+The objective of this project is to develop a machine learning pipeline to predict 
+the risk of future cognitive impairment using Polysomnography (PSG) recordings 
+and basic demographic data. This is an official entry for the George B. Moody 
+PhysioNet Challenge 2026.
+
+Data Sources:
+- Demographics: Age, Sex, BMI, Race, Ethnicity, etc. (CSV)
+- Physiological Signals: EEG, ECG, Respiratory, Arousals, Sleep Stages (EDF)
+
+2. MODEL ARCHITECTURE
+---------------------
+Type: LightGBM Ensemble (Seed-Based)
+Ensemble Size: 5 models trained with different random seeds for stability.
+
+Key Hyperparameters (Regularized for small sample size):
+- max_depth: 3
+- num_leaves: 7
+- min_data_in_leaf: 30
+- lambda_l1/lambda_l2: High regularization to prevent overfitting on 3-site data.
+- learning_rate: 0.05
+- n_estimators: Early stopping or fixed (~100-200 rounds).
+
+Evaluation Metric:
+- Primary: AUROC (between defined positive and negative risk groups).
+- Secondary: TPR at 5% capacity (Challenge score).
+- Threshold: Adjusted to 0.15 to account for expected low test prevalence.
+
+3. FEATURE ENGINEERING PIPELINE
+------------------------------
+Total Dimensions: 117 core features (234 with binary missingness indicators).
+
+Feature Groups:
+- Demographics (11): Age, Sex, BMI, Race/Ethnicity (standardized).
+- Sleep Architecture (22): Time in N1/N2/N3/REM, Efficiency, Latency.
+- Respiratory/Apnea (16): AHI, Oxygen Desaturation Indices.
+- Arousal Indices (12): Spontaneous and respiratory-related.
+- Limb Movements (6): PLM indices and density.
+- EEG Spectral Analysis (38): Delta, Theta, Alpha, Beta powers across channels (C3, C4).
+- ECG/HRV (9): Time-domain and frequency-domain heart rate variability.
+- Interaction Features (3): Clinically derived cross-modality signals.
+
+Domain Stabilization:
+- Rank-based Normalization: Applied to physiological features to ensure site 
+  and device invariance (handling differences in signal amplitudes across clinics).
+- Log Transformation: Applied to EEG and ECG spectral power features.
+
+4. REPOSITORY STRUCTURE (Root Level)
+-----------------------------------
+- team_code.py         : Main logic (train_model, load_model, run_model).
+- train_model.py       : Official entry point for training (DO NOT EDIT).
+- run_model.py         : Official entry point for inference (DO NOT EDIT).
+- helper_code.py       : Official utility functions for I/O and scoring.
+- evaluate_model.py    : Official local evaluation script.
+- Dockerfile           : Container build recipe (python:3.10-slim-bookworm).
+- requirements.txt     : Multi-environment pinned dependencies (edfio, lightgbm, etc).
+- .dockerignore       : Optimized build by excluding data/models from image.
+- .gitignore           : Excludes local data, models, and temp files from git.
+- channel_table.csv    : Mapping rules for standardized channel renaming.
+- AUTHORS.txt          : Official author list for CinC registration.
+- LICENSE.txt          : BSD-3-Clause license.
+- src/                 : Modular feature extraction code.
+
+5. SUBMISSION PROCESS
+---------------------
+1. Repository Maintenance:
+   - All non-submission files (notebooks, eda, local checklists) have been removed.
+   - Core scripts are aligned with the official physionet-example-2026 templates.
+2. Deployment:
+   - Private repository created: m-moeez123/PhysioNet-Challenge-2026
+   - Access granted to: physionetchallengeshelper (GitHub user).
+3. Final Steps:
+   - Submit Repository URL via official form: https://forms.gle/2fqLf5UU1oDNzNES9
+
+6. LOCAL ENVIRONMENT NOTES
+--------------------------
+Conda Environment: physionet2026
+Python Version: 3.13 (Local) / 3.10 (Docker)
+Base OS: Linux (Ubuntu 22.04 LTS compatible)
+
+================================================================================
+END OF REPORT
+================================================================================
