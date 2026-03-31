@@ -1,0 +1,29 @@
+Channel_Names
+C3-M2;C3-A2;C3:M2;C3M2;EEG C3-A2
+C4-M1;C4-A1;C4:M1;C4M1;EEG C4-A1
+F3-M2;F3-A2;F3:M2;F3M2
+F4-M1;F4-A1;F4:M1;F4M1
+O1-M2;O1-A2;O1:M2;O1M2
+O2-M1;O2-A1;O2:M1;O2M1
+M1;A1;EEG A1
+M2;A2;EEG A2
+CZ;Cz;CZ-REF
+E1-M2;E1:M2;LOC;LOC-A2;Left EOG;LEOG
+E2-M1;E2:M1;ROC;ROC-A1;Right EOG;REOG
+CHIN;CHIN1-CHIN2;Chin EMG;EMG-Chin;Chin1
+CHIN 1;Chin1
+CHIN 2;Chin2
+LLEG+;LAT+;Left Leg+;L Leg+;LL+
+LLEG-;LAT-;Left Leg-;L Leg-;LL-
+RLEG+;RAT+;Right Leg+;R Leg+;RL+
+RLEG-;RAT-;Right Leg-;R Leg-;RL-
+ECG;EKG;ECG1;ECG I;ECG-R;HR ECG
+AIRFLOW;Airflow;FLOW;Nasal Airflow;NasalAirflow;OralNasal
+PTAF;Pressure;Nasal Pressure;NAF2P-NAF1P
+CHEST;Chest;Thoracic;THO;Resp Chest
+ABD;Abdomen;Abdominal;ABDO;Resp Abd
+SPO2;SaO2;SpO2;Pulse Ox;PulseOx;O2Sat
+ETCO2;EtCO2;End-Tidal CO2
+SNORE;Snore;MIC;Microphone
+POSITION;Body Position;Pos
+LIGHT;Light;Lights

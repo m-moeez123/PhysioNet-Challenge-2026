@@ -1,0 +1,10 @@
+# PhysioNet 2026 challenge runtime dependencies.
+# Pinned to the versions validated in the `physionet2026` environment.
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.7.2
+edfio==0.4.13
+lightgbm==4.6.0
+joblib==1.5.3
+tqdm==4.67.3
