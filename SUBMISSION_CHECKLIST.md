@@ -37,5 +37,6 @@
 - [x] Local train and inference run complete outside container in `physionet2026` env.
 - [x] `run_model.py` writes `outputs/demographics.csv`.
 - [x] `requirements.txt` pinned to tested versions from `physionet2026` env.
+- [x] Private GitHub repository push to `main` completed.
 - [ ] Replace placeholder content in `AUTHORS.txt` with official CinC/registration author list.
-- [ ] Create private GitHub/GitLab repo, share with `physionetchallengeshelper`, then submit form.
+- [ ] Share repository with `physionetchallengeshelper`, then submit the official form.
