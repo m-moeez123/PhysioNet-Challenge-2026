@@ -30,3 +30,11 @@ data/
 
 # Kagglehub cache
 ~/.cache/kagglehub/
+
+# Non-submission files
+SUBMISSION_CHECKLIST.md
+download_data.py
+evaluate_local.py
+notebooks/
+src/models/
+src/tests/
