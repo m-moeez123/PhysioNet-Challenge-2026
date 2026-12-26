@@ -10,6 +10,7 @@ The pipeline extracts features from demographic information, sleep stages, respi
 
 The model uses 117 base features, missingness indicators, robust feature clipping/scaling, and log transforms for selected signal-power features. Training also calculates leave-one-site-out and stratified cross-validation diagnostics. No performance numbers are claimed here; results should only be reported with the relevant dataset, evaluation method, and reproducible evidence.
 
+
 ## Repository contents
 
 | Path | Purpose |
@@ -78,8 +79,7 @@ The Dockerfile copies the repository into the image. Keep local datasets, creden
 
 ## Attribution and licensing
 
-This project was developed using the [official PhysioNet Challenge 2026 Python example](https://github.com/physionetchallenges/python-example-2026) as a starting point. `helper_code.py`, `train_model.py`, `run_model.py`, and `evaluate_model.py` contain modifications to Challenge example code. The upstream example is licensed under the BSD 3-Clause License and credits **George B. Moody PhysioNet Challenges**; its copyright notice and license terms are preserved in [`LICENSE`](LICENSE). This attribution does not imply endorsement by the Challenge organizers.
-
+This project was developed using the [official PhysioNet Challenge 2026 Python example](https://github.com/physionetchallenges/python-example-2026) as a starting point. `helper_code.py`, `train_model.py`, `run_model.py`, and `evaluate_model.py` contain modifications to Challenge example code. The upstream example is licensed under the BSD 3-Clause License and credits **George B. Moody PhysioNet Challenges**; its copyright notice and license terms are preserved in [`LICENSE`](LICENSE).
 ## References
 
 - [George B. Moody PhysioNet Challenge 2026](https://moody-challenge.physionet.org/2026/)
