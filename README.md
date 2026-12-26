@@ -80,8 +80,6 @@ The Dockerfile copies the repository into the image. Keep local datasets, creden
 
 This project was developed using the [official PhysioNet Challenge 2026 Python example](https://github.com/physionetchallenges/python-example-2026) as a starting point. `helper_code.py`, `train_model.py`, `run_model.py`, and `evaluate_model.py` contain modifications to Challenge example code. The upstream example is licensed under the BSD 3-Clause License and credits **George B. Moody PhysioNet Challenges**; its copyright notice and license terms are preserved in [`LICENSE`](LICENSE). This attribution does not imply endorsement by the Challenge organizers.
 
-Project authors are listed in [`AUTHORS.txt`](AUTHORS.txt). The license file also identifies the project copyright holder. Review both authorship and licensing before redistributing this code or incorporating further third-party material.
-
 ## References
 
 - [George B. Moody PhysioNet Challenge 2026](https://moody-challenge.physionet.org/2026/)
